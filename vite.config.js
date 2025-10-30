@@ -4,5 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+	base: '/mohit-kumar-portfolio/',
 	plugins: [react(), tailwindcss()],
 })
